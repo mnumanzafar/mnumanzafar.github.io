@@ -1,0 +1,43 @@
+# Muhammad Noman Zafar — AI/ML Engineer, Data Analyst & Software QA Specialist
+
+> Official portfolio of Muhammad Noman Zafar, a Computer Science graduate from COMSATS University Islamabad (Sahiwal Campus) based in Lahore, Punjab, Pakistan. Focused on Machine Learning, NLP, Retrieval-Augmented Generation (RAG), Data Analytics, and Software Quality Assurance.
+
+## Identity & Contact
+- Name: Muhammad Noman Zafar
+- Role: AI/ML Engineer | NLP & RAG Developer | Data Analyst | Software QA
+- Location: Lahore, Punjab, Pakistan
+- Email: mnumanzafar832@gmail.com
+- Phone: +92 305-4666139
+- Portfolio: https://mnumanzafar.github.io/
+- GitHub: https://github.com/mnumanzafar
+- LinkedIn: https://www.linkedin.com/in/m-noman-zafar-321209260/
+
+## Core Technical Skills
+- ML & NLP: Python, scikit-learn, LightGBM, SHAP, PyTorch, TensorFlow, Hugging Face Transformers, BERT/RoBERTa, DistilBART, ROUGE evaluation
+- RAG & Generative AI: BM25, dense embeddings (sentence-transformers, BGE), Reciprocal Rank Fusion (RRF), ChromaDB, LangChain, LlamaIndex, FastAPI, Docker
+- Data Analytics & BI: pandas, NumPy, SQL, PostgreSQL, dbt, ETL, Power BI, Prometheus, Grafana
+- Software QA & Engineering: Manual, functional, regression, and API testing, Postman, Jira, Selenium/Playwright, Flutter, React, JavaScript, Firebase, Supabase, Git
+
+## Experience
+- AI/ML Trainee at NetSol Technologies Pakistan (3 Months): Python/EDA/scikit-learn, Deep Learning (PyTorch/TensorFlow) & Hugging Face Transformers, Generative AI (LLMs, RAG, vector databases), and MLOps deployment (FastAPI, Docker, AWS). Built an LLM & RAG Chatbot, Transformer NLP Pipeline, FinTech Predictive Neural Network, and Dockerized FastAPI services.
+- QA Intern at Subrays (6 Months): Tested three live client projects manually and via APIs, tracked defects in Jira, and built Postman regression collections (~100 requests per run).
+- QA Lead & Developer at Event Sphere (Final Year Project): Flutter, Firebase, Supabase (PostgreSQL), Postman, Jira. Designed 30+ test cases, validated 500 concurrent users (1.4s registration, 2.1s QR scan), and resolved concurrency race conditions with Firestore atomic transactions.
+
+## Featured Projects
+- AI-Augmented SEO & GEO Audit Platform (In Development, Team Lead): Local web app auditing webpage visibility to AI answer engines (ChatGPT, Perplexity) and search using FastAPI, React, ChromaDB, BM25 + dense hybrid retrieval (RRF), LightGBM, and SHAP.
+- NYC 311 Root Cause Analysis Platform: https://github.com/mnumanzafar/NYC-311-Root-Cause-Analysis-
+- Business Performance & Olist E-Commerce Dashboard: https://github.com/mnumanzafar/Business-Performance-Dashboard-with-Actionable-Recommendations
+- Self-Driving Car Controller (CARLA Simulator): https://github.com/mnumanzafar/CarlaFinalProject
+- Event Sphere (Final Year Project): https://github.com/mnumanzafar/event-sphere
+- Autonomous News Research & Aggregation System: https://github.com/mnumanzafar/Autonomous-News-Research-Aggregation-system-with-AI-powered-analysis
+- Mastra AI: https://github.com/mnumanzafar/MastraAi
+- The Bug Slayers: https://github.com/mnumanzafar/The-Bug-Slayers
+
+## Education & Certifications
+- BS Computer Science, COMSATS University Islamabad, Sahiwal Campus (Fall 2022 – July 2026, CGPA 3.11 / 4.0)
+- AI/ML Training Program, NetSol Pakistan (NIAI / NAVTTC, 2026)
+- Saylor University: CS207 Fundamentals of Machine Learning (98.00%), CS250 Python for Data Science (95.14%), BUS250 Business Intelligence & Analytics (90.00%)
+- The Open University (OpenLearn): AI Fluency
+- Udemy: Flutter Masterclass
+- Coursera: Increase SEO Traffic with WordPress; Build a Full Website using WordPress
+- TEVTA / PBTE Lahore: Computer Applications (800 Hours, Grade A+)
