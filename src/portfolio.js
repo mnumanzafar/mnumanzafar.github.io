@@ -233,13 +233,13 @@ const bigProjects = {
   projects: [
     {
       image: require("./assets/images/seoGeoLogo.png"),
-      projectName: "AI-Augmented SEO & GEO Audit Platform",
+      projectName: "AI-Augmented SEO & GEO Audit Platform (The Bug Slayers)",
       projectDesc:
-        "In Development (Team of 3, Project Lead) — Python, FastAPI, React, ChromaDB, LightGBM, SHAP, BM25. Local web app auditing webpage visibility to AI answer engines (ChatGPT, Perplexity) and search using hybrid retrieval (BM25 + dense + RRF) and explainable LightGBM + SHAP scoring.",
+        "21-screen AI-Augmented SEO & GEO Audit Platform (Team of 3, Project Lead) — Python, FastAPI, React, Hybrid RRF + JEV, ChromaDB, LightGBM, SHAP. Audits webpage visibility to AI answer engines (ChatGPT, Perplexity) and search.",
       footerLink: [
         {
-          name: "View GitHub",
-          url: "https://github.com/mnumanzafar?tab=repositories"
+          name: "View Repo",
+          url: "https://github.com/mnumanzafar/The-Bug-Slayers"
         }
       ]
     },
@@ -324,18 +324,6 @@ const bigProjects = {
         {
           name: "View Repo",
           url: "https://github.com/mnumanzafar/MastraAi"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/bugSlayersLogo.png"),
-      projectName: "The Bug Slayers",
-      projectDesc:
-        "Software QA and testing project repository showcasing defect tracking and quality assurance workflows.",
-      footerLink: [
-        {
-          name: "View Repo",
-          url: "https://github.com/mnumanzafar/The-Bug-Slayers"
         }
       ]
     },
