@@ -24,14 +24,13 @@
 - QA Lead & Developer at Event Sphere (Final Year Project): Flutter, Firebase, Supabase (PostgreSQL), Postman, Jira. Designed 30+ test cases, validated 500 concurrent users (1.4s registration, 2.1s QR scan), and resolved concurrency race conditions with Firestore atomic transactions.
 
 ## Featured Projects
-- The Bug Slayers — AI-Augmented SEO & GEO Audit Platform (Team Lead): 21-screen React + FastAPI platform auditing website visibility across Google Search and AI answer engines (ChatGPT, Perplexity, Gemini) using ChromaDB, BM25 + dense hybrid retrieval (RRF), JEV, LightGBM, SHAP explainability, and automated Fix Packs (128/128 tests passing). GitHub: https://github.com/mnumanzafar/The-Bug-Slayers
+- AI-Augmented SEO & GEO Audit Platform (The Bug Slayers): 21-screen AI-Augmented SEO & GEO Audit Platform (FastAPI, React, Hybrid RRF + JEV, ChromaDB, LightGBM, SHAP) — https://github.com/mnumanzafar/The-Bug-Slayers
 - NYC 311 Root Cause Analysis Platform: https://github.com/mnumanzafar/NYC-311-Root-Cause-Analysis-
 - Business Performance & Olist E-Commerce Dashboard: https://github.com/mnumanzafar/Business-Performance-Dashboard-with-Actionable-Recommendations
 - Self-Driving Car Controller (CARLA Simulator): https://github.com/mnumanzafar/CarlaFinalProject
 - Event Sphere (Final Year Project): https://github.com/mnumanzafar/event-sphere
 - Autonomous News Research & Aggregation System: https://github.com/mnumanzafar/Autonomous-News-Research-Aggregation-system-with-AI-powered-analysis
 - Mastra AI: https://github.com/mnumanzafar/MastraAi
-- The Bug Slayers: https://github.com/mnumanzafar/The-Bug-Slayers
 
 ## Education & Certifications
 - BS Computer Science, COMSATS University Islamabad, Sahiwal Campus (Fall 2022 – July 2026, CGPA 3.11 / 4.0)
