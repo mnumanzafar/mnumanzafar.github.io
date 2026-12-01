@@ -65,6 +65,9 @@
 .contact-input,
 .contact-textarea {
   width: 100%;
+  flex: 1;
+  min-width: 0;
+  transform: none;
   padding: 0.85rem 1rem;
   border-radius: 8px;
   border: 1px solid #d1d5db;
