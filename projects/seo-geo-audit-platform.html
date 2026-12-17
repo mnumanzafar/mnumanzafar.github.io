@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI-Augmented SEO &amp; GEO Audit Platform (RAG, LightGBM, SHAP) | Muhammad Noman Zafar</title>
+    <meta
+      name="description"
+      content="Case study by Muhammad Noman Zafar: 21-screen AI-Augmented SEO &amp; GEO Audit Platform built with Python, FastAPI, React, ChromaDB, Hybrid Retrieval (BM25 + dense + RRF + JEV), LightGBM, and SHAP explainability."
+    />
+    <meta name="author" content="Muhammad Noman Zafar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mnumanzafar.github.io/projects/seo-geo-audit-platform.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://mnumanzafar.github.io/projects/seo-geo-audit-platform.html" />
+    <meta property="og:title" content="AI-Augmented SEO &amp; GEO Audit Platform (RAG, LightGBM, SHAP) | Muhammad Noman Zafar" />
+    <meta
+      property="og:description"
+      content="21-screen AI-Augmented SEO &amp; GEO Audit Platform auditing webpage visibility to AI answer engines (ChatGPT, Perplexity) and search using FastAPI, React, ChromaDB, Hybrid RRF + JEV, LightGBM, and SHAP."
+    />
+    <meta property="og:image" content="https://mnumanzafar.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="AI-Augmented SEO &amp; GEO Audit Platform | Muhammad Noman Zafar" />
+    <meta
+      property="twitter:description"
+      content="21-screen AI-Augmented SEO &amp; GEO Audit Platform built with FastAPI, React, ChromaDB, Hybrid RRF + JEV, LightGBM, and SHAP."
+    />
+    <meta property="twitter:image" content="https://mnumanzafar.github.io/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "AI-Augmented SEO & GEO Audit Platform (The Bug Slayers)",
+        "description": "21-screen AI-Augmented SEO & GEO Audit Platform auditing webpage visibility to AI answer engines (ChatGPT, Perplexity) and search using FastAPI, React, Hybrid RRF + JEV, ChromaDB, LightGBM, and SHAP.",
+        "codeRepository": "https://github.com/mnumanzafar/The-Bug-Slayers",
+        "programmingLanguage": ["Python", "JavaScript"],
+        "runtimePlatform": "FastAPI, React, ChromaDB",
+        "url": "https://mnumanzafar.github.io/projects/seo-geo-audit-platform.html",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammad Noman Zafar",
+          "url": "https://mnumanzafar.github.io/"
+        }
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #171c28;
+        --card: #1e2436;
+        --border: #374151;
+        --accent: #6c63ff;
+        --accent-light: #c4b5fd;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.7;
+      }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-bottom: 2rem;
+      }
+      a { color: var(--accent-light); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .btn {
+        display: inline-block;
+        padding: 0.65rem 1.2rem;
+        border-radius: 8px;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+      }
+      .btn:hover { opacity: 0.92; text-decoration: none; }
+      .btn-outline {
+        background: transparent;
+        border: 1px solid var(--accent-light);
+        color: var(--accent-light);
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1.75rem;
+        margin-top: 1.5rem;
+      }
+      h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 0.75rem; }
+      h2 { font-size: 1.3rem; color: var(--accent-light); margin: 0 0 0.75rem; }
+      .subtitle { color: var(--muted); margin: 0 0 1.25rem; }
+      .pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+      .pill {
+        background: #2d2a55;
+        border: 1px solid #8b5cf6;
+        color: #fff;
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.875rem;
+      }
+      ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+      li { margin-bottom: 0.5rem; }
+      footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav">
+        <a href="https://mnumanzafar.github.io/">← Back to Muhammad Noman Zafar Portfolio</a>
+        <a class="btn" href="https://github.com/mnumanzafar/The-Bug-Slayers" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+      </nav>
+
+      <header>
+        <h1>AI-Augmented SEO &amp; GEO Audit Platform (The Bug Slayers)</h1>
+        <p class="subtitle">
+          21-screen Generative Engine Optimization (GEO) and Technical SEO audit web application built by
+          <strong>Muhammad Noman Zafar</strong> (Project Lead, Team of 3) — Lahore, Pakistan.
+        </p>
+        <div class="pills">
+          <span class="pill">Python</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">React</span>
+          <span class="pill">ChromaDB</span>
+          <span class="pill">BM25 + Dense RRF</span>
+          <span class="pill">JEV Scoring</span>
+          <span class="pill">LightGBM</span>
+          <span class="pill">SHAP</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2>Problem &amp; Objective</h2>
+          <p>
+            Traditional SEO tools check HTML tags and keywords for search engines, but modern discovery increasingly depends on
+            AI answer engines such as ChatGPT and Perplexity. This platform audits how visible, retrievable, and citable a
+            webpage is to both classical search engines and RAG-based AI answer engines.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>System Architecture &amp; ML/RAG Pipeline</h2>
+          <ul>
+            <li><strong>Three-Tier 24-Module Architecture:</strong> Designed a three-tier FastAPI + React system spanning 21 interactive audit screens and a 24-module backend specification.</li>
+            <li><strong>Hybrid Retrieval &amp; Joint Embedding Scoring:</strong> Implemented hybrid retrieval combining lexical BM25 and dense vector embeddings in ChromaDB, merged with Reciprocal Rank Fusion (RRF) and Joint Embedding Validation (JEV).</li>
+            <li><strong>Explainable LightGBM + SHAP Retrievability Scorer:</strong> Built an explainable LightGBM retrievability model with SHAP feature attributions, evaluated on site-level held-out splits to pinpoint what limits AI citation.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Explore More</h2>
+          <p>
+            <a class="btn" href="https://github.com/mnumanzafar/The-Bug-Slayers" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
+            <a class="btn btn-outline" href="https://mnumanzafar.github.io/" style="margin-left:0.6rem;">Full AI/ML Portfolio</a>
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>By <a href="https://mnumanzafar.github.io/">Muhammad Noman Zafar</a> · AI/ML Engineer, NLP &amp; RAG Developer · Lahore, Pakistan · <a href="mailto:mnumanzafar832@gmail.com">mnumanzafar832@gmail.com</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NYC 311 Root Cause Analysis Platform (dbt, PostgreSQL, Grafana) | Muhammad Noman Zafar</title>
+    <meta
+      name="description"
+      content="Case study by Muhammad Noman Zafar: NYC 311 Root Cause Analysis Platform built with Python, dbt, PostgreSQL, React, MCP Server, Prometheus, Grafana, and 90+ automated tests."
+    />
+    <meta name="author" content="Muhammad Noman Zafar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mnumanzafar.github.io/projects/nyc-311-root-cause-analysis.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://mnumanzafar.github.io/projects/nyc-311-root-cause-analysis.html" />
+    <meta property="og:title" content="NYC 311 Root Cause Analysis Platform (dbt, PostgreSQL, Grafana) | Muhammad Noman Zafar" />
+    <meta
+      property="og:description"
+      content="Analytics and observability platform built with Python, dbt, PostgreSQL, React, MCP Server, Prometheus, Grafana, and 90+ automated data quality and logic tests."
+    />
+    <meta property="og:image" content="https://mnumanzafar.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="NYC 311 Root Cause Analysis Platform | Muhammad Noman Zafar" />
+    <meta
+      property="twitter:description"
+      content="Data engineering and root cause analytics platform using Python, dbt, PostgreSQL, React, MCP Server, Prometheus, and Grafana."
+    />
+    <meta property="twitter:image" content="https://mnumanzafar.github.io/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "NYC 311 Root Cause Analysis Platform",
+        "description": "Data analytics platform uncovering root causes behind complaint volume and resolution times using Python, dbt, PostgreSQL, React, MCP Server, Prometheus, and Grafana with 90+ automated tests.",
+        "codeRepository": "https://github.com/mnumanzafar/NYC-311-Root-Cause-Analysis-",
+        "programmingLanguage": ["Python", "SQL", "JavaScript"],
+        "runtimePlatform": "dbt, PostgreSQL, React, Prometheus, Grafana",
+        "url": "https://mnumanzafar.github.io/projects/nyc-311-root-cause-analysis.html",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammad Noman Zafar",
+          "url": "https://mnumanzafar.github.io/"
+        }
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #171c28;
+        --card: #1e2436;
+        --border: #374151;
+        --accent: #6c63ff;
+        --accent-light: #c4b5fd;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.7;
+      }
+      .container { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+      a { color: var(--accent-light); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .btn { display: inline-block; padding: 0.65rem 1.2rem; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; }
+      .btn:hover { opacity: 0.92; text-decoration: none; }
+      .btn-outline { background: transparent; border: 1px solid var(--accent-light); color: var(--accent-light); }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.75rem; margin-top: 1.5rem; }
+      h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 0.75rem; }
+      h2 { font-size: 1.3rem; color: var(--accent-light); margin: 0 0 0.75rem; }
+      .subtitle { color: var(--muted); margin: 0 0 1.25rem; }
+      .pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+      .pill { background: #2d2a55; border: 1px solid #8b5cf6; color: #fff; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.875rem; }
+      ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+      li { margin-bottom: 0.5rem; }
+      footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav">
+        <a href="https://mnumanzafar.github.io/">← Back to Muhammad Noman Zafar Portfolio</a>
+        <a class="btn" href="https://github.com/mnumanzafar/NYC-311-Root-Cause-Analysis-" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+      </nav>
+
+      <header>
+        <h1>NYC 311 Root Cause Analysis Platform</h1>
+        <p class="subtitle">
+          End-to-end data engineering, analytics, and observability platform by <strong>Muhammad Noman Zafar</strong>.
+        </p>
+        <div class="pills">
+          <span class="pill">Python</span>
+          <span class="pill">dbt</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">React</span>
+          <span class="pill">MCP Server</span>
+          <span class="pill">Prometheus</span>
+          <span class="pill">Grafana</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2>Overview</h2>
+          <p>
+            Built an analytics platform to identify the underlying root causes behind NYC 311 municipal complaint volume
+            spikes and resolution time bottlenecks across agencies and neighborhoods.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Key Engineering &amp; Quality Highlights</h2>
+          <ul>
+            <li><strong>dbt &amp; PostgreSQL Data Modeling:</strong> Structured raw civic service-request records into tested dbt transformation models with automated data quality checks.</li>
+            <li><strong>90+ Automated Tests:</strong> Added over 90 automated tests covering SQL/dbt data transformations, schema invariants, and application logic.</li>
+            <li><strong>Observability &amp; Tooling:</strong> Integrated Prometheus metrics, Grafana dashboards, React UI, and an MCP Server interface for querying analytical insights.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Explore More</h2>
+          <p>
+            <a class="btn" href="https://github.com/mnumanzafar/NYC-311-Root-Cause-Analysis-" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
+            <a class="btn btn-outline" href="https://mnumanzafar.github.io/" style="margin-left:0.6rem;">Full AI/ML Portfolio</a>
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>By <a href="https://mnumanzafar.github.io/">Muhammad Noman Zafar</a> · Data Analyst &amp; AI/ML Engineer · Lahore, Pakistan · <a href="mailto:mnumanzafar832@gmail.com">mnumanzafar832@gmail.com</a></p>
+      </footer>
+    </div>
+  </body>
+</html>
