@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Olist Brazilian E-Commerce &amp; Business Performance Power BI Dashboard | Muhammad Noman Zafar</title>
+    <meta
+      name="description"
+      content="Case study by Muhammad Noman Zafar: Business Performance &amp; Olist Brazilian E-Commerce Power BI Dashboard built with Python, pandas, SQL, and Power BI."
+    />
+    <meta name="author" content="Muhammad Noman Zafar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mnumanzafar.github.io/projects/olist-ecommerce-dashboard.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://mnumanzafar.github.io/projects/olist-ecommerce-dashboard.html" />
+    <meta property="og:title" content="Olist Brazilian E-Commerce &amp; Business Performance Power BI Dashboard | Muhammad Noman Zafar" />
+    <meta
+      property="og:description"
+      content="Relational SQL + pandas data cleaning and interactive Power BI business performance dashboard analyzing e-commerce delivery delays and customer review scores."
+    />
+    <meta property="og:image" content="https://mnumanzafar.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Olist E-Commerce Power BI Dashboard | Muhammad Noman Zafar" />
+    <meta
+      property="twitter:description"
+      content="Business Performance &amp; Olist E-Commerce Dashboard using Python, pandas, SQL, and Power BI."
+    />
+    <meta property="twitter:image" content="https://mnumanzafar.github.io/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "Business Performance & Olist Brazilian E-Commerce Dashboard",
+        "description": "Cleaned and joined relational e-commerce datasets in SQL and pandas, and built a Power BI dashboard with actionable recommendations on delivery delays and review scores.",
+        "codeRepository": "https://github.com/mnumanzafar/Business-Performance-Dashboard-with-Actionable-Recommendations",
+        "programmingLanguage": ["Python", "SQL"],
+        "runtimePlatform": "pandas, Power BI",
+        "url": "https://mnumanzafar.github.io/projects/olist-ecommerce-dashboard.html",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammad Noman Zafar",
+          "url": "https://mnumanzafar.github.io/"
+        }
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #171c28;
+        --card: #1e2436;
+        --border: #374151;
+        --accent: #6c63ff;
+        --accent-light: #c4b5fd;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.7;
+      }
+      .container { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+      a { color: var(--accent-light); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .btn { display: inline-block; padding: 0.65rem 1.2rem; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; }
+      .btn:hover { opacity: 0.92; text-decoration: none; }
+      .btn-outline { background: transparent; border: 1px solid var(--accent-light); color: var(--accent-light); }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.75rem; margin-top: 1.5rem; }
+      h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 0.75rem; }
+      h2 { font-size: 1.3rem; color: var(--accent-light); margin: 0 0 0.75rem; }
+      .subtitle { color: var(--muted); margin: 0 0 1.25rem; }
+      .pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+      .pill { background: #2d2a55; border: 1px solid #8b5cf6; color: #fff; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.875rem; }
+      ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+      li { margin-bottom: 0.5rem; }
+      footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav">
+        <a href="https://mnumanzafar.github.io/">← Back to Muhammad Noman Zafar Portfolio</a>
+        <a class="btn" href="https://github.com/mnumanzafar/Business-Performance-Dashboard-with-Actionable-Recommendations" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+      </nav>
+
+      <header>
+        <h1>Business Performance &amp; Olist Brazilian E-Commerce Dashboard</h1>
+        <p class="subtitle">
+          SQL, Python, and Power BI analytics project with actionable recommendations by <strong>Muhammad Noman Zafar</strong>.
+        </p>
+        <div class="pills">
+          <span class="pill">Python</span>
+          <span class="pill">pandas</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Power BI</span>
+          <span class="pill">EDA &amp; BI</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2>Overview</h2>
+          <p>
+            Analyzed multi-table relational e-commerce datasets (orders, customers, items, sellers, payments, and reviews)
+            to diagnose operational bottlenecks affecting customer satisfaction and delivery performance.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Analytics Workflow &amp; Insights</h2>
+          <ul>
+            <li><strong>Relational Data Cleaning:</strong> Cleaned, normalized, and joined relational e-commerce tables using SQL and pandas.</li>
+            <li><strong>Power BI Dashboard:</strong> Designed interactive executive visuals tracking delivery delays, regional shipping performance, and customer review scores.</li>
+            <li><strong>Actionable Recommendations:</strong> Linked late-delivery thresholds directly to review-score drop-offs to guide logistics improvements.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Explore More</h2>
+          <p>
+            <a class="btn" href="https://github.com/mnumanzafar/Business-Performance-Dashboard-with-Actionable-Recommendations" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
+            <a class="btn btn-outline" href="https://mnumanzafar.github.io/" style="margin-left:0.6rem;">Full AI/ML Portfolio</a>
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>By <a href="https://mnumanzafar.github.io/">Muhammad Noman Zafar</a> · Data Analyst &amp; AI/ML Engineer · Lahore, Pakistan · <a href="mailto:mnumanzafar832@gmail.com">mnumanzafar832@gmail.com</a></p>
+      </footer>
+    </div>
+  </body>
+</html>

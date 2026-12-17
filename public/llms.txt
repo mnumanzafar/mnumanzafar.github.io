@@ -31,6 +31,12 @@
 - Autonomous News Research & Aggregation System: https://github.com/mnumanzafar/Autonomous-News-Research-Aggregation-system-with-AI-powered-analysis
 - Mastra AI: https://github.com/mnumanzafar/MastraAi
 
+## Project Case Studies
+- AI-Augmented SEO & GEO Audit Platform: https://mnumanzafar.github.io/projects/seo-geo-audit-platform.html
+- NYC 311 Root Cause Analysis Platform: https://mnumanzafar.github.io/projects/nyc-311-root-cause-analysis.html
+- Olist Brazilian E-Commerce Power BI Dashboard: https://mnumanzafar.github.io/projects/olist-ecommerce-dashboard.html
+- Self-Driving Car PID Controller (CARLA Simulator): https://mnumanzafar.github.io/projects/carla-self-driving-controller.html
+
 ## Education & Certifications
 - BS Computer Science, COMSATS University Islamabad, Sahiwal Campus (Fall 2022 – July 2026, CGPA 3.11 / 4.0)
 - AI/ML Training Program, NetSol Pakistan (NIAI / NAVTTC, 2026)

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Self-Driving Car PID Controller in CARLA Simulator (Python, NumPy) | Muhammad Noman Zafar</title>
+    <meta
+      name="description"
+      content="Case study by Muhammad Noman Zafar: Autonomous vehicle PID speed and lookahead steering controller implemented in Python and NumPy for the CARLA simulator."
+    />
+    <meta name="author" content="Muhammad Noman Zafar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mnumanzafar.github.io/projects/carla-self-driving-controller.html" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://mnumanzafar.github.io/projects/carla-self-driving-controller.html" />
+    <meta property="og:title" content="Self-Driving Car PID Controller in CARLA Simulator | Muhammad Noman Zafar" />
+    <meta
+      property="og:description"
+      content="Autonomous vehicle controller in CARLA simulator with PID speed control, anti-windup, brake/throttle switching, and lookahead waypoint steering."
+    />
+    <meta property="og:image" content="https://mnumanzafar.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Self-Driving Car PID Controller in CARLA Simulator | Muhammad Noman Zafar" />
+    <meta
+      property="twitter:description"
+      content="Python and NumPy longitudinal and lateral PID vehicle controller in CARLA simulator."
+    />
+    <meta property="twitter:image" content="https://mnumanzafar.github.io/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "Self-Driving Car Controller (CARLA Simulator)",
+        "description": "Autonomous vehicle controller following a racetrack waypoint path in CARLA simulator using PID speed control with anti-windup and lookahead waypoint steering PID.",
+        "codeRepository": "https://github.com/mnumanzafar/CarlaFinalProject",
+        "programmingLanguage": ["Python"],
+        "runtimePlatform": "NumPy, CARLA Simulator",
+        "url": "https://mnumanzafar.github.io/projects/carla-self-driving-controller.html",
+        "author": {
+          "@type": "Person",
+          "name": "Muhammad Noman Zafar",
+          "url": "https://mnumanzafar.github.io/"
+        }
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #171c28;
+        --card: #1e2436;
+        --border: #374151;
+        --accent: #6c63ff;
+        --accent-light: #c4b5fd;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.7;
+      }
+      .container { max-width: 900px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+      .nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+      a { color: var(--accent-light); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .btn { display: inline-block; padding: 0.65rem 1.2rem; border-radius: 8px; background: var(--accent); color: #fff; font-weight: 600; }
+      .btn:hover { opacity: 0.92; text-decoration: none; }
+      .btn-outline { background: transparent; border: 1px solid var(--accent-light); color: var(--accent-light); }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.75rem; margin-top: 1.5rem; }
+      h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 0.75rem; }
+      h2 { font-size: 1.3rem; color: var(--accent-light); margin: 0 0 0.75rem; }
+      .subtitle { color: var(--muted); margin: 0 0 1.25rem; }
+      .pills { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+      .pill { background: #2d2a55; border: 1px solid #8b5cf6; color: #fff; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.875rem; }
+      ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+      li { margin-bottom: 0.5rem; }
+      footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav">
+        <a href="https://mnumanzafar.github.io/">← Back to Muhammad Noman Zafar Portfolio</a>
+        <a class="btn" href="https://github.com/mnumanzafar/CarlaFinalProject" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+      </nav>
+
+      <header>
+        <h1>Self-Driving Car Controller (CARLA Simulator)</h1>
+        <p class="subtitle">
+          University of Toronto Coursera autonomous driving project implemented in Python &amp; NumPy by <strong>Muhammad Noman Zafar</strong>.
+        </p>
+        <div class="pills">
+          <span class="pill">Python</span>
+          <span class="pill">NumPy</span>
+          <span class="pill">CARLA Simulator</span>
+          <span class="pill">PID Control</span>
+          <span class="pill">Autonomous Driving</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2>Overview</h2>
+          <p>
+            Implemented longitudinal and lateral vehicle control for an autonomous car following a racetrack waypoint path
+            inside the CARLA driving simulator.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Control Implementation</h2>
+          <ul>
+            <li><strong>Longitudinal Speed Control:</strong> Implemented PID speed tracking with integral anti-windup and smooth brake/throttle switching.</li>
+            <li><strong>Lateral Steering Control:</strong> Built a lookahead waypoint steering controller driven by PID on heading error, with actuator outputs clamped to valid vehicle steering limits.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Explore More</h2>
+          <p>
+            <a class="btn" href="https://github.com/mnumanzafar/CarlaFinalProject" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
+            <a class="btn btn-outline" href="https://mnumanzafar.github.io/" style="margin-left:0.6rem;">Full AI/ML Portfolio</a>
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>By <a href="https://mnumanzafar.github.io/">Muhammad Noman Zafar</a> · AI/ML Engineer · Lahore, Pakistan · <a href="mailto:mnumanzafar832@gmail.com">mnumanzafar832@gmail.com</a></p>
+      </footer>
+    </div>
+  </body>
+</html>
